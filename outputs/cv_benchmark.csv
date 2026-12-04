@@ -1,0 +1,29 @@
+Feature Set,CV Protocol,Model,Acc,BalAcc,MacroF1,LogLoss
+base,Stratified 5-Fold,Majority Dummy,0.602 +/- 0.003,0.333 +/- 0.000,0.250 +/- 0.001,14.357
+base,Stratified 5-Fold,Stratified Dummy,0.432 +/- 0.042,0.308 +/- 0.043,0.303 +/- 0.041,20.485
+base,Stratified 5-Fold,LogReg (default),0.758 +/- 0.038,0.530 +/- 0.031,0.512 +/- 0.030,0.614
+base,Stratified 5-Fold,LogReg (balanced),0.620 +/- 0.046,0.596 +/- 0.061,0.536 +/- 0.042,0.821
+base,Stratified 5-Fold,RF (checkpoint cw),0.735 +/- 0.038,0.524 +/- 0.047,0.530 +/- 0.050,0.691
+base,Stratified 5-Fold,RF (balanced),0.655 +/- 0.043,0.571 +/- 0.054,0.542 +/- 0.039,0.771
+base,Stratified 5-Fold,HistGB (balanced),0.618 +/- 0.042,0.552 +/- 0.051,0.520 +/- 0.035,0.847
+base,War-Grouped 5-Fold,Majority Dummy,0.596 +/- 0.033,0.333 +/- 0.000,0.249 +/- 0.008,14.553
+base,War-Grouped 5-Fold,Stratified Dummy,0.435 +/- 0.039,0.333 +/- 0.056,0.320 +/- 0.053,20.374
+base,War-Grouped 5-Fold,LogReg (default),0.729 +/- 0.122,0.520 +/- 0.069,0.495 +/- 0.082,0.641
+base,War-Grouped 5-Fold,LogReg (balanced),0.618 +/- 0.227,0.535 +/- 0.111,0.508 +/- 0.148,0.870
+base,War-Grouped 5-Fold,RF (checkpoint cw),0.697 +/- 0.131,0.493 +/- 0.065,0.470 +/- 0.086,0.712
+base,War-Grouped 5-Fold,RF (balanced),0.695 +/- 0.147,0.554 +/- 0.082,0.539 +/- 0.101,0.786
+base,War-Grouped 5-Fold,HistGB (balanced),0.632 +/- 0.184,0.545 +/- 0.095,0.510 +/- 0.119,0.923
+extended,Stratified 5-Fold,Majority Dummy,0.602 +/- 0.003,0.333 +/- 0.000,0.250 +/- 0.001,14.357
+extended,Stratified 5-Fold,Stratified Dummy,0.432 +/- 0.042,0.308 +/- 0.043,0.303 +/- 0.041,20.485
+extended,Stratified 5-Fold,LogReg (default),0.818 +/- 0.030,0.580 +/- 0.020,0.559 +/- 0.021,0.545
+extended,Stratified 5-Fold,LogReg (balanced),0.715 +/- 0.034,0.599 +/- 0.045,0.580 +/- 0.030,0.733
+extended,Stratified 5-Fold,RF (checkpoint cw),0.805 +/- 0.034,0.584 +/- 0.036,0.582 +/- 0.043,0.585
+extended,Stratified 5-Fold,RF (balanced),0.770 +/- 0.046,0.580 +/- 0.050,0.580 +/- 0.047,0.630
+extended,Stratified 5-Fold,HistGB (balanced),0.757 +/- 0.039,0.606 +/- 0.041,0.593 +/- 0.031,0.691
+extended,War-Grouped 5-Fold,Majority Dummy,0.596 +/- 0.033,0.333 +/- 0.000,0.249 +/- 0.008,14.553
+extended,War-Grouped 5-Fold,Stratified Dummy,0.435 +/- 0.039,0.333 +/- 0.056,0.320 +/- 0.053,20.374
+extended,War-Grouped 5-Fold,LogReg (default),0.800 +/- 0.064,0.571 +/- 0.040,0.552 +/- 0.052,0.597
+extended,War-Grouped 5-Fold,LogReg (balanced),0.675 +/- 0.131,0.579 +/- 0.115,0.544 +/- 0.076,0.829
+extended,War-Grouped 5-Fold,RF (checkpoint cw),0.771 +/- 0.064,0.545 +/- 0.022,0.527 +/- 0.040,0.615
+extended,War-Grouped 5-Fold,RF (balanced),0.774 +/- 0.096,0.577 +/- 0.063,0.562 +/- 0.072,0.653
+extended,War-Grouped 5-Fold,HistGB (balanced),0.744 +/- 0.053,0.581 +/- 0.062,0.560 +/- 0.042,0.743
