@@ -70,3 +70,20 @@ Battle.csv
     python main.py
 
 The program trains a Random Forest on the battle data, prints test accuracy and a confusion matrix, then shows SHAP explanations for one confident correct prediction and one low-confidence miss.
+
+## Project Structure
+
+- `battles.csv` — CDB90 battle dataset (`is_hero == 1` yields 600 historical battles across 59 wars)
+- `src/data.py` — Data loading, Kaggle negative-value artifact detection, leakage guards, and preprocessing
+- `src/evaluate.py` — 5-fold Stratified & War-Grouped CV across 7 models and base vs. extended feature sets
+- `src/models.py` — War-grouped `GridSearchCV`, Sigmoid calibration, deferral analysis, and binary sensitivity check
+- `src/explain.py` — TreeSHAP computation, additivity verification, commander briefs, and figure generation
+- `main.py` — CLI entry point for evaluation, historical battle lookup, and what-if tactical scenarios
+- `tests/test_pipeline.py` — `pytest` correctness, leakage, determinism, and SHAP additivity suite
+
+## Setup and Reproducible Execution
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
