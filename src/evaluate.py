@@ -7,6 +7,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import StratifiedGroupKFold, StratifiedKFold, cross_validate
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
+from sklearn.calibration import CalibratedClassifierCV
 
 from src.data import build_preprocessor, load_battles
 
@@ -71,6 +72,21 @@ def build_candidate_models(feature_set: str, has_negatives: bool) -> dict[str, P
                 random_state=RANDOM_STATE,
             )),
         ]),
+        
+        'RF (tuned + calibrated)': CalibratedClassifierCV(
+            Pipeline([
+                ('pre', make_pre()),
+                ('clf', RandomForestClassifier(
+                    n_estimators=150,
+                    max_depth=6,
+                    min_samples_leaf=3,
+                    class_weight='balanced',
+                    random_state=RANDOM_STATE,
+                )),
+            ]),
+            method='sigmoid',
+            cv=5,
+        ),
     }
 
 
